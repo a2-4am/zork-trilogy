@@ -990,3 +990,46 @@ grabs you by the scruff
 >{include} _go_to_bat_room
 > bat, jump
 !re-read the manual
+
+# ----------------------------------------------------------------------
+* score-352
+# Glowing sword is worth treasure points. Putting it in a container
+# freezes its value. Taking that container to the living room and
+# putting the sword directly in the case, without taking it out of the
+# container, allows you to score 352 points, which breaks the endgame.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/a5d14e642b7358d9207b8793bbc0eddb26d7640b
+#
+>{include} _go_to_boat
+> get pump
+> launch
+> get buoy
+> e
+> get out of boat
+> deflate boat
+> get boat
+> s. s
+> w. w. sw. u. u. nw. w. w. w
+> open buoy
+> drop emerald
+> drop buoy
+> d. n
+> get sword
+> w
+> s. e. u
+> get knife
+> sw. e. s. se
+> drop boat
+> inflate boat with pump
+> put sword in boat
+> deflate boat
+> get boat
+> nw. s. w. u. d. ne. u
+> s. s. e. w. w
+> drop boat
+> inflate boat with pump
+> get boat
+> put sword in case
+> get emerald
+> put emerald in case
+> score
+Your score is 350
