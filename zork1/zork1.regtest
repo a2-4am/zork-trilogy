@@ -1047,3 +1047,23 @@ grabs you by the scruff
 > put emerald in case
 > score
 Your score is 350
+
+# ----------------------------------------------------------------------
+* boat-of-holding
+# Deflating or puncturing the magic boat would make it act as a
+# "bag of holding" and allow you to hold more than you would otherwise.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/5d963a774cf4629c42a3a99e4aba056d408393d1
+#
+>{include} _go_to_boat
+> get out of boat
+> get pump
+> deflate boat
+> get boat
+> n. w. w. w. w. w. s. u
+> drop boat
+> get coffin
+> inflate boat with pump
+> put coffin in boat
+> deflate boat
+> get boat
+too heavy
