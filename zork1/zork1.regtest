@@ -1073,7 +1073,19 @@ too heavy
 # Attempting to launch the boat when not in the boat should display
 # a custom message.
 # Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/746e0603ec7e7e80ab3706bfd329319b92c4aaaf
+#
 >{include} _go_to_boat
 > get out of boat
 > launch boat
 You're not in the boat!
+
+# ----------------------------------------------------------------------
+* rusty-knife-with-sword
+# Touching the rusty knife while holding the sword should give the same
+# custom message as attempting to take the rusty knife.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/b9d6864c62720eaecafa5a2b3f5e7c5ab35492f2
+#
+>{include} _fast_kill_troll
+> w. s. e. u
+> touch rusty knife
+blinding blue light
