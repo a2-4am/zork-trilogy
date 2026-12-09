@@ -1067,3 +1067,13 @@ Your score is 350
 > deflate boat
 > get boat
 too heavy
+
+# ----------------------------------------------------------------------
+* boat-launch
+# Attempting to launch the boat when not in the boat should display
+# a custom message.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/746e0603ec7e7e80ab3706bfd329319b92c4aaaf
+>{include} _go_to_boat
+> get out of boat
+> launch boat
+You're not in the boat!
