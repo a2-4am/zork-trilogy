@@ -170,7 +170,7 @@
 > get all
 > d. d
 
-* _go_to_squeaky_room
+* _go_to_slide_room
 >{include} _go_to_hades
 > ring bell
 > get candles
@@ -191,7 +191,11 @@
 > put trunk and trident in case
 > d. n. e. n. ne. n
 > get all
-> n. n. u. n. n. w. n. w
+> n. n. u. n. n. w
+
+* _go_to_squeaky_room
+>{include} _go_to_slide_room
+> n. w
 > drop torch
 > turn on lamp
 
@@ -687,6 +691,16 @@ You notice something funny
 > turn off lamp
 > light match
 > wait
+It is now pitch black.
+
+# ----------------------------------------------------------------------
+* lose-light-slide
+# When you drop your only light source down the slide, the game
+# should say "It is now pitch black."
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/a4c7479ecf10d1cd07fd0daa19c26bad293d1228
+#
+>{include}_go_to_slide_room
+> put torch in slide
 It is now pitch black.
 
 # ----------------------------------------------------------------------
