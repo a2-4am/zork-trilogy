@@ -702,6 +702,19 @@ You notice something funny
 !You have died
 
 # ----------------------------------------------------------------------
+* burn-manual
+# The manual in the studio should be burnable, which should kill you.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/1357fb2f5106110174f03a7d5400ce1023dd8364
+#
+>{include} _go_to_end_living_room
+> get matchbook
+> d. s. e. n
+> get manual
+> light match
+> burn manual
+You have died
+
+# ----------------------------------------------------------------------
 * lose-light-match
 # When a lit match is your only light source and it goes out, the game
 # should say "It is now pitch black."
