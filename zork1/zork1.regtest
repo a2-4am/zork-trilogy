@@ -203,7 +203,7 @@
 >{include} _go_to_squeaky_room
 > n
 
-* _go_to_boat
+* _go_to_machine
 >{include} _go_to_bat_room
 > get figurine
 > s
@@ -225,6 +225,9 @@
 > get coal and candles and screwdriver
 > s
 > open lid
+
+* _go_to_boat
+>{include} _go_to_machine
 > put coal in machine
 > close lid
 > turn switch with screwdriver
@@ -385,6 +388,22 @@ tan label: Taken.
 > drop nest
 > d
 There is a bird's nest here.
+
+# ----------------------------------------------------------------------
+* nathan-67
+# When turning the coal into diamond, it should only work if there is
+# nothing else in the machine.
+#
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/6a8e832337a8553d22130049c41f742fb8a192f7
+#
+>{include} _go_to_machine
+> put coal in machine
+> put matchbook in machine
+> close lid
+> turn switch with screwdriver
+> drop screwdriver
+> open lid
+!matchbook
 
 # ----------------------------------------------------------------------
 * nathan-69
