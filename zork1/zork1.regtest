@@ -1151,3 +1151,25 @@ blinding blue light
 >{include} _go_to_end_living_room
 > read map
 !(Taken)
+
+# ----------------------------------------------------------------------
+* tool-chest-close
+# Tool chests in the Maintenance Room should crumble when you try to
+# close them.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/ba7847ce3a59b797b61b15c3cecc552dbec750a3
+#
+>{include} _go_to_dam_lobby
+> n
+> close tool chest
+crumble when you touch them
+
+# ----------------------------------------------------------------------
+* tool-chest-open
+# Attempting to open the tool chests in the Maintenance Room should
+# display a message that they are already open.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/ba7847ce3a59b797b61b15c3cecc552dbec750a3
+#
+>{include} _go_to_dam_lobby
+> n
+> open tool chest
+already open
