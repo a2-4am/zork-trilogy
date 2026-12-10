@@ -288,7 +288,7 @@
 > kill troll
 > kill troll
 
-* _fast_kill_thief
+* _fast_go_to_thief
 > n. e. open. w. w
 > get sword
 > get lamp
@@ -309,6 +309,9 @@
 > odysseus
 > jump. jump. jump. jump. jump
 > u
+
+* _fast_kill_thief
+>{include} _fast_go_to_thief
 > kill thief with knife
 > again
 > again
@@ -1108,3 +1111,21 @@ You're not in the boat!
 > w. s. e. u
 > touch rusty knife
 blinding blue light
+
+# ----------------------------------------------------------------------
+* stiletto
+# After killing the thief, don't list the stiletto as a treasure that
+# reappeared.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/0679cee2d2d67aaac012b0d5b4be77d753772d83
+#
+>{include} _fast_go_to_thief
+> kill thief with knife
+!stiletto
+> again
+!stiletto
+> again
+!stiletto
+> again
+!stiletto
+> again
+!stiletto
