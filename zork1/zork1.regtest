@@ -1142,3 +1142,12 @@ blinding blue light
 !stiletto
 > again
 !stiletto
+
+# ----------------------------------------------------------------------
+* inhibit-auto-take
+# Don't auto-take objects out of the trophy case.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/6364d0870e0115787bf7b5d3e587ad3168cc6ea5
+#
+>{include} _go_to_end_living_room
+> read map
+!(Taken)
