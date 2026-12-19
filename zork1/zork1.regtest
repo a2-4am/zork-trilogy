@@ -1173,3 +1173,15 @@ crumble when you touch them
 > n
 > open tool chest
 already open
+
+# ----------------------------------------------------------------------
+* rusty-knife-no-sword
+# Touching the rusty knife while not holding the sword should display
+# a message.
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/fe4626a649810f9272d6760b8bd97dd61d9f2438
+#
+>{include} _fast_kill_troll
+> w. s. e. u
+> drop sword
+> touch rusty knife
+Fiddling
