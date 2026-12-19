@@ -950,13 +950,21 @@ when it gets to the next room." CR CR>
 	       (<EQUAL? ,HERE ,MAZE-9> ,MAZE-11)
 	       (<EQUAL? ,HERE ,MAZE-12> ,MAZE-5)>>
 
-<ROUTINE RUSTY-KNIFE-FCN ()
-	<COND (<VERB? TAKE RUB>
-	       <AND <IN? ,SWORD ,WINNER>
-		    <TELL
+<ROUTINE RUSTY-KNIFE-WARNING ()
+	<COND (<IN? ,SWORD ,WINNER>
+	       <TELL
 "As you touch the rusty knife, your sword gives a single pulse of blinding
-blue light." CR>>
-	       <RETURN <VERB? RUB>>)
+blue light." CR>
+	       <RTRUE>)>
+	<RFALSE>>
+
+<ROUTINE RUSTY-KNIFE-FCN ("AUX" FLASH?)
+	<COND (<VERB? TAKE>
+	       <RUSTY-KNIFE-WARNING>
+	       <RFALSE>)
+	      (<AND <VERB? RUB>
+		    <NOT <IN? ,PRSO ,WINNER>>>
+	       <RUSTY-KNIFE-WARNING>)
 	      (<OR <AND <EQUAL? ,PRSI ,RUSTY-KNIFE>
 			<VERB? ATTACK>>
 		   <AND <VERB? SWING>
