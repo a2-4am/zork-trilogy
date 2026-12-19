@@ -3752,36 +3752,36 @@ carcass has disappeared." CR>
 
 "messages for cyclops (note that he has no weapon"
 
-<GLOBAL CYCLOPS-MELEE
- <TABLE (PURE)
-  <LTABLE (PURE)
-   <LTABLE (PURE) "The Cyclops misses, but the backwash almost knocks you over.">
-   <LTABLE (PURE) "The Cyclops rushes you, but runs into the wall.">>
-  <LTABLE (PURE)
-   <LTABLE (PURE) "The Cyclops sends you crashing to the floor, unconscious.">>
-  <LTABLE (PURE)
-   <LTABLE (PURE) "The Cyclops breaks your neck with a massive smash.">>
-  <LTABLE (PURE)
-   <LTABLE (PURE) "A quick punch, but it was only a glancing blow.">
-   <LTABLE (PURE) "A glancing blow from the Cyclops' fist.">>
-  <LTABLE (PURE)
-   <LTABLE (PURE) "The monster smashes his huge fist into your chest, breaking several
-ribs.">
-   <LTABLE (PURE) "The Cyclops almost knocks the wind out of you with a quick punch.">>
-  <LTABLE (PURE)
-   <LTABLE (PURE) "The Cyclops lands a punch that knocks the wind out of you.">
-   <LTABLE (PURE) "Heedless of your weapons, the Cyclops tosses you against the rock
-wall of the room.">>
-  <LTABLE (PURE)
-   <LTABLE (PURE) "The Cyclops grabs your " F-WEP ", tastes it, and throws it to the
-ground in disgust.">
-   <LTABLE (PURE) "The monster grabs you on the wrist, squeezes, and you drop your
-" F-WEP " in pain.">>
-  <LTABLE (PURE)
-   <LTABLE (PURE) "The Cyclops seems unable to decide whether to broil or stew his
-dinner.">>
-  <LTABLE (PURE)
-   <LTABLE (PURE) "The Cyclops, no sportsman, dispatches his unconscious victim.">>>>
+;<GLOBAL CYCLOPS-MELEE
+; <TABLE (PURE)
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "The Cyclops misses, but the backwash almost knocks you over.">
+;   <LTABLE (PURE) "The Cyclops rushes you, but runs into the wall.">>
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "The Cyclops sends you crashing to the floor, unconscious.">>
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "The Cyclops breaks your neck with a massive smash.">>
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "A quick punch, but it was only a glancing blow.">
+;   <LTABLE (PURE) "A glancing blow from the Cyclops' fist.">>
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "The monster smashes his huge fist into your chest, breaking several
+;ribs.">
+;   <LTABLE (PURE) "The Cyclops almost knocks the wind out of you with a quick punch.">>
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "The Cyclops lands a punch that knocks the wind out of you.">
+;   <LTABLE (PURE) "Heedless of your weapons, the Cyclops tosses you against the rock
+;wall of the room.">>
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "The Cyclops grabs your " F-WEP ", tastes it, and throws it to the
+;ground in disgust.">
+;   <LTABLE (PURE) "The monster grabs you on the wrist, squeezes, and you drop your
+;" F-WEP " in pain.">>
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "The Cyclops seems unable to decide whether to broil or stew his
+;dinner.">>
+;  <LTABLE (PURE)
+;   <LTABLE (PURE) "The Cyclops, no sportsman, dispatches his unconscious victim.">>>>
 
 "messages for troll"
 
@@ -3893,12 +3893,12 @@ livelihood.">>>>
 <CONSTANT V-PROB 3>	;"prob of waking if unconscious"
 <CONSTANT V-MSGS 4>	;"messages for that villain"
 
-"This table must be after TROLL-MELEE, THIEF-MELEE, CYCLOPS-MELEE defined!"
+"This table must be after TROLL-MELEE, THIEF-MELEE defined!"
 
 <GLOBAL VILLAINS
 	<LTABLE <TABLE TROLL SWORD 1 0 TROLL-MELEE>
 		<TABLE THIEF KNIFE 1 0 THIEF-MELEE>
-		<TABLE CYCLOPS <> 0 0 CYCLOPS-MELEE>>>
+		<TABLE CYCLOPS <> 0 0 <>>>> ;"cyclops is a villain but never fights"
 
 "DEMONS"
 
