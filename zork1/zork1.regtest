@@ -1185,3 +1185,16 @@ already open
 > drop sword
 > touch rusty knife
 Fiddling
+
+# ----------------------------------------------------------------------
+* swim-near-water
+# A regression in the unreleased r119 caused SWIM near water to produce
+# an incomplete message. (This test will pass in r88.)
+# Fixed in https://github.com/eriktorbjorn/zork-trilogy/commit/e02c0ea53e8239e05ac75737fabb4358479ba808
+#
+>{include} _go_to_round_room
+> e. e. e
+> e
+> e
+> swim
+dungeon
